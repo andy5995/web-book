@@ -1,6 +1,6 @@
 # Book Site
 
-This code provides creates a static website to read a book (e.g., a novel or technical book) online. The experience is designed to be similar to using an e-reader, with features such as:
+This code creates a static website to read a book (e.g., a novel or technical book) online. The experience is designed to be similar to using an e-reader, with features such as:
 
 * Table of contents for easy navigation
 * Current position tracking
